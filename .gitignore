@@ -1,0 +1,4 @@
+.wav
+bin
+test/*.wav
+.DS_Store
